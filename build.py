@@ -13,6 +13,7 @@ OUT = ROOT / "dist"
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 TEMPLATE = (ROOT / "page.html").read_text(encoding="utf-8")
 CATEGORIES = SITE.get("categories", [])
+FONTS = {"tibetan": "[\u0f00-\u0fff]", "devanagari": "[\u0900-\u097f]"}
 MARKDOWN = "commonmark_x-raw_html-raw_attribute-fenced_divs-bracketed_spans"
 BASE_URL = os.getenv("SITE_BASE_URL", "").rstrip("/")
 url = urlsplit(BASE_URL)
@@ -30,10 +31,15 @@ def page(title, content, path="/", description=""):
     name = SITE["title"]
     display = title if title == name else f"{title} · {name}"
     canonical = f'<link rel="canonical" href="{escape(BASE_URL + path)}">' if BASE_URL else ""
+    # Fetch the script fonts early, only on pages that use them.
+    preload = "".join(
+        f'<link rel="preload" href="{BASE}/fonts/noto-serif-{script}.woff2" as="font" type="font/woff2" crossorigin>'
+        for script, letters in FONTS.items() if re.search(letters, content)
+    )
     return TEMPLATE.format(
         title=escape(display), name=escape(name), language=escape(SITE.get("language", "en")),
         description=escape(description or SITE["description"]), email=escape(SITE["contact_email"]),
-        base=BASE, canonical=canonical, content=content,
+        base=BASE, canonical=canonical, preload=preload, content=content,
     )
 
 

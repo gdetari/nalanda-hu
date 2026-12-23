@@ -1,10 +1,10 @@
 @font-face {
   font-family: "Noto Serif Tibetan"; src: url("fonts/noto-serif-tibetan.woff2") format("woff2");
-  font-display: swap; unicode-range: U+0F00-0FFF;
+  font-display: block; unicode-range: U+0F00-0FFF;
 }
 @font-face {
   font-family: "Noto Serif Devanagari"; src: url("fonts/noto-serif-devanagari.woff2") format("woff2");
-  font-display: swap; unicode-range: U+0900-097F, U+200C-200D;
+  font-display: block; unicode-range: U+0900-097F, U+200C-200D;
 }
 
 :root {
@@ -61,6 +61,7 @@ h3 { font-size: 1.3rem; }
     .script {
       color: transparent; background: var(--gold) var(--leaf) 0 0 / 360px 120px; -webkit-background-clip: text; background-clip: text;
       filter: drop-shadow(0 -.4px 0 var(--glint)) drop-shadow(0 .6px .2px var(--edge));
+      padding: .5em .1em; margin: -.5em -.1em; /* Safari paints the gold only inside the box, so make room for vowel signs. */
     }
     .chant:nth-of-type(2n) .script { background-position: 130px 40px; }
     .chant:nth-of-type(3n) .script { background-position: 250px 80px; }
