@@ -100,7 +100,7 @@ Ezek a szabályok csak szó belsejében érvényesek.
 | Minden jó tulajdonság alapja | yon tan kun gzhir gyur ma | jönten kün sir gyurma |
 | Sákjamuni Buddha dicsérete | rgyun chags gsum pa | gyüncsak szumpa |
 | Szívszútra | shes rab snying po | sérap nyingpo |
-| A Mikcéma-mantra | dmigs brtse ma | mikcéma |
+| Mikcéma-mantra | dmigs brtse ma | mikcéma |
 | Drágakőfüzér | rin chen phreng ba | rincsen trengva |
 | A középút alapvető bölcsessége | dbu ma rtsa ba shes rab | uma cava sérap |
 | Négyszáz versszak a középútról | bzhi brgya pa | sigyapa |

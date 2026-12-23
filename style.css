@@ -11,9 +11,13 @@
   color-scheme: light dark;
   --paper: #faf7ef; --ink: #322b25; --muted: #675d52; --accent: #8c4329; --wash: #f2eadc;
   --line: #ded4c3; --rule: 1px solid var(--line);
+  --gold: #96640c; --leaf: url("images/gold-light.webp"); --glint: #fff0bd; --edge: #4a2c00b0;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #1e1b18; --ink: #eee7dd; --muted: #c2b4a4; --accent: #efae90; --wash: #2c2520; --line: #54473e; }
+  :root {
+    --paper: #1e1b18; --ink: #eee7dd; --muted: #c2b4a4; --accent: #efae90; --wash: #2c2520; --line: #54473e;
+    --gold: #e0b54d; --leaf: url("images/gold-dark.webp"); --glint: #fff8d8a0; --edge: #000c;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -46,22 +50,33 @@ h3 { font-size: 1.3rem; }
 .entries li { border-top: var(--rule); padding: .92rem 0; font-size: 1.08rem; }
 
 .heading { text-align: center; }
-.heading::after { content: ""; display: block; width: 4rem; margin: 2rem auto 0; border-top: 1px solid var(--accent); opacity: .55; }
+.heading::after { content: ""; display: block; width: 7rem; height: 1.5px; margin: 2rem auto 0; background: linear-gradient(90deg, transparent, var(--gold) 30% 70%, transparent); }
 .author { margin: 0; }
 .subtitle { margin: 0; font-size: 1.25rem; font-style: italic; line-height: 1.4; color: var(--muted); text-wrap: balance; }
 
-.script { display: block; color: var(--accent); font-family: "Noto Serif Tibetan", "Noto Serif Devanagari", Kailasa, "Microsoft Himalaya", serif; font-style: normal; letter-spacing: 0; }
+.script { display: block; width: fit-content; color: var(--gold); font-family: "Noto Serif Tibetan", "Noto Serif Devanagari", Kailasa, "Microsoft Himalaya", serif; font-style: normal; letter-spacing: 0; }
+/* Gold leaf shows through the letters. Print and older browsers keep the plain gold. */
+@media screen and (forced-colors: none) {
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    .script {
+      color: transparent; background: var(--gold) var(--leaf) 0 0 / 360px 120px; -webkit-background-clip: text; background-clip: text;
+      filter: drop-shadow(0 -.4px 0 var(--glint)) drop-shadow(0 .6px .2px var(--edge));
+    }
+    .chant:nth-of-type(2n) .script { background-position: 130px 40px; }
+    .chant:nth-of-type(3n) .script { background-position: 250px 80px; }
+  }
+}
 .source { margin: 1.25rem 0 0; font-style: italic; line-height: 1.45; color: var(--muted); text-wrap: balance; }
 :is(h1, .subtitle) + .source { margin-top: 1.9rem; }
-.source .script { font-size: 1.85rem; line-height: 1.65; }
-.source .script:lang(sa) { font-size: 1.65rem; }
+.source .script { margin-inline: auto; font-size: 2rem; line-height: 1.65; }
+.source .script:lang(sa) { font-size: 1.75rem; }
 .source small { font-size: .85em; font-style: normal; }
 .chant { font-size: .95rem; line-height: 1.5; letter-spacing: .04em; }
 .chant .script { font-size: 1.5rem; line-height: 1.9; }
 .prose .chant + p:not(.chant) { margin-top: 2.2rem; }
 @media (max-width: 480px) {
-  .source .script { font-size: 1.5rem; }
-  .source .script:lang(sa) { font-size: 1.3rem; }
+  .source .script { font-size: 1.6rem; }
+  .source .script:lang(sa) { font-size: 1.4rem; }
   .chant { font-size: .82rem; letter-spacing: .02em; }
   .chant .script { font-size: 1.22rem; }
 }

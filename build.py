@@ -118,7 +118,8 @@ def build():
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "index.html").write_text(html, encoding="utf-8")
     shutil.copyfile(ROOT / "style.css", OUT / "style.css")
-    shutil.copytree(ROOT / "fonts", OUT / "fonts")
+    for folder in ("fonts", "images"):
+        shutil.copytree(ROOT / folder, OUT / folder)
     (OUT / ".nojekyll").touch()
     print(f"Built {len(pages) - 1} post(s).")
 

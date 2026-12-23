@@ -1,5 +1,5 @@
 ---
-title: A Mikcéma-mantra
+title: Mikcéma-mantra
 category: mantra
 author: Congkhapa láma
 tibetan_hu: mikcéma
