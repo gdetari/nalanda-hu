@@ -125,7 +125,7 @@ def build():
     for source in sorted((ROOT / "posts").glob("*.md")):
         if source.is_symlink() or not source.is_file():
             continue
-        path = f"/posts/{source.stem}/"
+        path = f"/texts/{source.stem}/"
         title, category, html = post(source, path, highlighting)
         pages[path] = html
         link = f'<li><a href="{BASE}{path}">{escape(title)}</a></li>'
