@@ -1,9 +1,17 @@
 @font-face {
-  font-family: "Noto Serif Tibetan"; src: url("fonts/noto-serif-tibetan.woff2") format("woff2");
+  font-family: "Noto Serif Tibetan"; font-weight: 400; src: url("fonts/noto-serif-tibetan-regular.woff2") format("woff2");
   font-display: block; unicode-range: U+0F00-0FFF;
 }
 @font-face {
-  font-family: "Noto Serif Devanagari"; src: url("fonts/noto-serif-devanagari.woff2") format("woff2");
+  font-family: "Noto Serif Tibetan"; font-weight: 500; src: url("fonts/noto-serif-tibetan-medium.woff2") format("woff2");
+  font-display: block; unicode-range: U+0F00-0FFF;
+}
+@font-face {
+  font-family: "Noto Serif Devanagari"; font-weight: 400; src: url("fonts/noto-serif-devanagari-regular.woff2") format("woff2");
+  font-display: block; unicode-range: U+0900-097F, U+200C-200D;
+}
+@font-face {
+  font-family: "Noto Serif Devanagari"; font-weight: 500; src: url("fonts/noto-serif-devanagari-medium.woff2") format("woff2");
   font-display: block; unicode-range: U+0900-097F, U+200C-200D;
 }
 
@@ -49,7 +57,7 @@ h3 { font-size: 1.3rem; }
 .author { margin: 0; }
 .subtitle { margin: 0; font-size: 1.25rem; font-style: italic; line-height: 1.4; color: var(--muted); text-wrap: balance; }
 
-.script { display: block; width: fit-content; color: var(--gold); font-family: "Noto Serif Tibetan", "Noto Serif Devanagari", Kailasa, "Microsoft Himalaya", serif; font-style: normal; letter-spacing: 0; }
+.script { display: block; width: fit-content; color: var(--gold); font-family: "Noto Serif Tibetan", "Noto Serif Devanagari", Kailasa, "Microsoft Himalaya", serif; font-style: normal; font-weight: 500; letter-spacing: 0; }
 /* Gold leaf shows through the letters. Print and older browsers keep the plain gold. */
 @media screen and (forced-colors: none) {
   @supports (background-clip: text) or (-webkit-background-clip: text) {
@@ -58,6 +66,9 @@ h3 { font-size: 1.3rem; }
       filter: drop-shadow(0 -.4px 0 var(--glint)) drop-shadow(0 .6px .2px var(--edge));
       padding: .5em .1em; margin: -.5em -.1em; /* Safari paints the gold only inside the box, so make room for vowel signs. */
     }
+    /* Bring the reading up under the line. Tibetan stacks need more room below than Sanskrit letters. */
+    .chant .script { margin-bottom: -.54em; }
+    .chant .script:lang(sa) { margin-bottom: -.7em; }
     .chant:nth-of-type(2n) .script { background-position: 130px 40px; }
     .chant:nth-of-type(3n) .script { background-position: 250px 80px; }
   }
@@ -67,14 +78,15 @@ h3 { font-size: 1.3rem; }
 .source .script { margin-inline: auto; font-size: 1.75rem; line-height: 1.65; }
 .source .script:lang(sa) { font-size: 1.9rem; }
 .source small { font-size: .85em; font-style: normal; }
-.chant { font-size: .95rem; line-height: 1.5; letter-spacing: .04em; }
-.chant .script { font-size: 1.5rem; line-height: 1.9; }
+.chant { font-size: .95rem; line-height: 1.4; letter-spacing: .04em; }
+.chant .script { font-size: 1.25rem; font-weight: 400; line-height: 1.75; }
+.prose .chant { margin-block: 1rem; }
 .prose .chant + p:not(.chant) { margin-top: 2.2rem; }
 @media (max-width: 480px) {
   .source .script { font-size: 1.4rem; }
   .source .script:lang(sa) { font-size: 1.5rem; }
   .chant { font-size: .82rem; letter-spacing: .02em; }
-  .chant .script { font-size: 1.22rem; }
+  .chant .script { font-size: 1.08rem; }
 }
 
 /* The main page: one leaf for each text, grouped by category. */
@@ -92,7 +104,7 @@ body:has(.entries) main { padding-top: clamp(2.5rem, 6vw, 4rem); }
 }
 .entries a:has(.script) { min-height: 9.9rem; }
 .entries a:hover { border-color: var(--gold); }
-.entries .script { font-size: 1.8rem; font-weight: 400; line-height: 1.65; margin-bottom: calc(-.5em + .3rem); }
+.entries .script { font-size: 1.8rem; line-height: 1.65; margin-bottom: calc(-.5em + .3rem); }
 @media (max-width: 480px) {
   body:has(.entries) .frame { width: calc(100% - 2rem); }
   .category { margin: 2.9rem 0 1.25rem; }

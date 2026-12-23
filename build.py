@@ -19,7 +19,9 @@ OUT = ROOT / "dist"
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 TEMPLATE = (ROOT / "page.html").read_text(encoding="utf-8")
 CATEGORIES = SITE.get("categories", [])
-FONTS = {"tibetan": "[\u0f00-\u0fff]", "devanagari": "[\u0900-\u097f\u200c\u200d]"}
+LETTERS = {"tibetan": "[\u0f00-\u0fff]", "devanagari": "[\u0900-\u097f\u200c\u200d]"}
+# The lines in the body use the regular weight. The titles use the medium weight.
+WEIGHTS = {"regular": '(?<=<p class="chant">)', "medium": '(?<!<p class="chant">)'}
 MARKDOWN = "commonmark_x-raw_html-raw_attribute-fenced_divs-bracketed_spans"
 BASE_URL = os.getenv("SITE_BASE_URL", "").rstrip("/")
 url = urlsplit(BASE_URL)
@@ -33,6 +35,14 @@ def pandoc(text, source, target, *options):
     return subprocess.check_output(cmd, input=text, encoding="utf-8")
 
 
+def font_letters(html):
+    """List each script font with the letters that the page sets in it."""
+    for script, letters in LETTERS.items():
+        for weight, place in WEIGHTS.items():
+            text = "".join(re.findall(place + '<span class="script"[^>]*>([^<]*)', html))
+            yield f"noto-serif-{script}-{weight}.woff2", "".join(sorted(set(re.findall(letters, text))))
+
+
 def page(title, content, path="/", description=""):
     name = SITE["title"]
     description = description or SITE["description"]
@@ -41,8 +51,8 @@ def page(title, content, path="/", description=""):
     canonical = f'<link rel="canonical" href="{escape(BASE_URL + path)}">' if BASE_URL else ""
     # Fetch the script fonts early, only on pages that use them.
     preload = "".join(
-        f'<link rel="preload" href="{BASE}/fonts/noto-serif-{script}.woff2" as="font" type="font/woff2" crossorigin>'
-        for script, letters in FONTS.items() if re.search(letters, content)
+        f'<link rel="preload" href="{BASE}/fonts/{name}" as="font" type="font/woff2" crossorigin>'
+        for name, used in font_letters(content) if used
     )
     return TEMPLATE.format(
         title=escape(display), name=escape(name), language=escape(SITE.get("language", "en")),
@@ -112,11 +122,9 @@ def homepage(groups):
 
 def shrink_fonts(text):
     """Keep only the letters that the texts use. Without fontTools the site gets the full fonts."""
-    for script, letters in FONTS.items():
-        used = "".join(sorted(set(re.findall(letters, text))))
+    for name, used in font_letters(text):
         if subset and used:
-            name = f"fonts/noto-serif-{script}.woff2"
-            subset([str(ROOT / name), f"--text={used}", "--flavor=woff2", f"--output-file={OUT / name}"])
+            subset([str(ROOT / "fonts" / name), f"--text={used}", "--flavor=woff2", f"--output-file={OUT / 'fonts' / name}"])
 
 
 def build():
