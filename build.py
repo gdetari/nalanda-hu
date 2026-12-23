@@ -35,6 +35,8 @@ def pandoc(text, source, target, *options):
 
 def page(title, content, path="/", description=""):
     name = SITE["title"]
+    description = description or SITE["description"]
+    summary = f'<meta name="description" content="{escape(description)}">' if description else ""
     display = title if title == name else f"{title} · {name}"
     canonical = f'<link rel="canonical" href="{escape(BASE_URL + path)}">' if BASE_URL else ""
     # Fetch the script fonts early, only on pages that use them.
@@ -44,7 +46,7 @@ def page(title, content, path="/", description=""):
     )
     return TEMPLATE.format(
         title=escape(display), name=escape(name), language=escape(SITE.get("language", "en")),
-        description=escape(description or SITE["description"]), email=escape(SITE["contact_email"]),
+        description=summary, email=escape(SITE["contact_email"]),
         base=BASE, canonical=canonical, preload=preload, content=content,
     )
 
