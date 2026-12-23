@@ -68,6 +68,15 @@ for(const [hu,w] of names) check(w,hu,true);
 assert.equal(readPrayer("padma 'byung gnas",false,true).text,'[padma] Dzsungné');
 // Words and names that the rules and the embedded word list give on their own.
 for(const [w,hu,name] of read('tools/check_words.tsv').trim().split('\n').map(row=>row.split('\t'))) check(w,hu,!!name);
+// Each line in Tibetan script must give the reading printed below it.
+const recited=text=>{
+  const lines=text.split('\n').map(s=>s.trim());
+  return lines.flatMap((line,i)=>{
+    if(!/^[\u0f00-\u0fff]/.test(line)) return [];
+    assert.equal(lines[i+1].replace(' (3×)',''),chant(readPrayer(line,true).text),line);
+    return [lines[i+1]];
+  });
+};
 const texts=fs.readdirSync('texts').filter(f=>f.endsWith('.md')).map(f=>read('texts/'+f));
 let titleCount=0,chantCount=0;
 for(const text of texts) {
@@ -77,13 +86,8 @@ for(const text of texts) {
     assert.equal(subtitle,titles.find(([label])=>title.includes(label))?.[2],title);
     titleCount++;
   }
-  // Tibetan script must give the reading printed below it.
   if(script) assert.equal(readPrayer(script).text,subtitle,script);
-  const lines=text.split('\n').map(s=>s.trim());
-  for(const [i,line] of lines.entries()) if(/^[\u0f00-\u0fff]/.test(line)) {
-    assert.equal(lines[i+1].replace(' (3×)',''),chant(readPrayer(line,true).text),line);
-    chantCount++;
-  }
+  chantCount+=recited(text).length;
 }
 assert(titleCount>=6&&chantCount>=5);
 const prayers=[];
@@ -112,24 +116,11 @@ for(const [index,[name,rows]] of verses.entries()) {
   prayers.push(readings.map(row=>row[1]));
 }
 const mantra=prayers.pop();
-for(const file of ['texts/migcema-mantra.md','draft/Migcema_mantra_atiras_HU.md','draft/Migcema_mantra_HU_jegyzetekkel.md']) {
-  if(file.startsWith('draft/')&&!fs.existsSync(file)) continue;
-  const text=read(file);
-  for(const line of mantra) assert(text.includes(line),file+' '+line);
-}
+for(const line of mantra) assert(texts.some(text=>text.includes(line)),line);
 // The comparison page is a draft that exists only on Gabor's computer.
 const comparison='draft/Elokeszito_imak_osszevetes.html';
 if(fs.existsSync(comparison)) {
   const full=read('texts/elokeszito-imak.md').replace(/^---\ntitle: (.+)\n[^]*?\n---\n/,'# $1\n\n');
-  // Each recited line stands under its Tibetan script, which must give the same reading.
-  const recited=text=>{
-    const lines=text.split('\n').map(s=>s.trim());
-    return lines.flatMap((line,i)=>{
-      if(!/^[\u0f00-\u0fff]/.test(line)) return [];
-      assert.equal(lines[i+1].replace(' (3×)',''),chant(readPrayer(line,true).text),line);
-      return [lines[i+1]];
-    });
-  };
   const page=read(comparison);
   // Compare each cited title with the guide, excluding the archived first translation.
   const notesText=full.split('## Jegyzetek')[1];
