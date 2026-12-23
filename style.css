@@ -1,3 +1,12 @@
+@font-face {
+  font-family: "Noto Serif Tibetan"; src: url("fonts/noto-serif-tibetan.woff2") format("woff2");
+  font-display: swap; unicode-range: U+0F00-0FFF;
+}
+@font-face {
+  font-family: "Noto Serif Devanagari"; src: url("fonts/noto-serif-devanagari.woff2") format("woff2");
+  font-display: swap; unicode-range: U+0900-097F, U+200C-200D;
+}
+
 :root {
   color-scheme: light dark;
   --paper: #faf7ef; --ink: #322b25; --muted: #675d52; --accent: #8c4329; --wash: #f2eadc;
@@ -27,17 +36,36 @@ header a { text-decoration: none; }
 .brand, .entries a { font-weight: 700; }
 
 h1, h2, h3 { line-height: 1.14; letter-spacing: -.025em; text-wrap: balance; }
-h1 { font-size: clamp(2.5rem, 9vw, 4.4rem); margin: .85rem 0 1rem; }
+h1 { font-size: clamp(2.2rem, 7.5vw, 3.6rem); margin: .85rem 0 .9rem; }
 h2 { font-size: 1.65rem; }
 h3 { font-size: 1.3rem; }
-.category { margin: 3rem 0 0; font: 600 .82rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.category, .author { font: 600 .82rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.category { margin: 3rem 0 0; }
 .entries { margin: 3rem 0 0; padding: 0; list-style: none; }
 .category + .entries { margin-top: .6rem; }
 .entries li { border-top: var(--rule); padding: .92rem 0; font-size: 1.08rem; }
 
-.author { margin: 0; text-align: right; font-style: italic; color: var(--muted); }
-.subtitle { margin: -.4rem 0 1rem; font-size: 1.3rem; font-weight: 700; line-height: 1.3; text-wrap: balance; }
-.original { margin: 1.4rem 0 .9rem; text-align: center; color: var(--muted); text-wrap: balance; }
+.heading { text-align: center; }
+.heading::after { content: ""; display: block; width: 4rem; margin: 2rem auto 0; border-top: 1px solid var(--accent); opacity: .55; }
+.author { margin: 0; }
+.subtitle { margin: 0; font-size: 1.25rem; font-style: italic; line-height: 1.4; color: var(--muted); text-wrap: balance; }
+
+.script { display: block; color: var(--accent); font-family: "Noto Serif Tibetan", "Noto Serif Devanagari", Kailasa, "Microsoft Himalaya", serif; font-style: normal; letter-spacing: 0; }
+.source { margin: 1.25rem 0 0; font-style: italic; line-height: 1.45; color: var(--muted); text-wrap: balance; }
+:is(h1, .subtitle) + .source { margin-top: 1.9rem; }
+.source .script { font-size: 1.85rem; line-height: 1.65; }
+.source .script:lang(sa) { font-size: 1.65rem; }
+.source small { font-size: .85em; font-style: normal; }
+.chant { font-size: .95rem; line-height: 1.5; letter-spacing: .04em; }
+.chant .script { font-size: 1.5rem; line-height: 1.9; }
+.prose .chant + p:not(.chant) { margin-top: 2.2rem; }
+@media (max-width: 480px) {
+  .source .script { font-size: 1.5rem; }
+  .source .script:lang(sa) { font-size: 1.3rem; }
+  .chant { font-size: .82rem; letter-spacing: .02em; }
+  .chant .script { font-size: 1.22rem; }
+}
+
 .prose { margin-block: 2.65rem; }
 .prose :is(p, ul, ol) { margin-block: 1.15rem; }
 .prose :is(h2, h3, h4, h5, h6) { margin-block: 2rem .9rem; }

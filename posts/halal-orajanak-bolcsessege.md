@@ -1,8 +1,10 @@
 ---
 title: "A nemes mahájána szútra: „A halál órájának magasztos bölcsessége”"
 category: szútra
-sanskrit: Árja Atjajadnyána Náma Mahájána Szútra
-tibetan: phakpa daka jese sedzsava thekpa csenpö do
+sanskrit_hu: Árja Atjajadnyána Náma Mahájána Szútra
+sanskrit_script: आर्यात्ययज्ञाननाममहायानसूत्र
+tibetan_hu: pakpa daka jésé sé dzsava tekpa csenpö do
+tibetan_script: འཕགས་པ་འདའ་ཀ་ཡེ་ཤེས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 ---
 Leborulok minden buddha és bódhiszattva előtt.
 

@@ -1,7 +1,8 @@
 ---
 title: Sákjamuni Buddha dicsérete
 category: vers
-tibetan: gyüncsak szumpa
+tibetan_hu: gyüncsak szumpa
+tibetan_script: རྒྱུན་ཆགས་གསུམ་པ།
 ---
 Tanító, Áldott, Tathágata, Arhat, tökéletesen és teljesen Felébredett, tudásban és erényes tettekben tökéletes, Szugata, a világ ismerője, a megszelídítendő emberek felülmúlhatatlan vezetője, istenek és emberek tanítója; Buddha, Áldott, dicsőséges Győzedelmes, a Sákja nemzetségből való Legyőző – leborulok előtted, felajánlást teszek neked, és menedéket veszek nálad. (3×)
 
@@ -30,7 +31,7 @@ Tanító, Áldott, Tathágata, Arhat, tökéletesen és teljesen Felébredett, t
    az egyetlen út, a magasztos végső valóság –\
    leborulok a békehozó dharma előtt.
 
-6. A felszabadultak, s a felszabadulás útját is megmutatják,\
+6. A felszabadultak, akik a felszabadulás útját is megmutatják,\
    akik odaadással követik az erkölcsi előírásokat,\
    a felismerésekben gazdag szent mező –\
    leborulok a szangha előtt.

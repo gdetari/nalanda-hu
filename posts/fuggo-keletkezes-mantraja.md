@@ -1,13 +1,15 @@
 ---
 title: A függő keletkezés lényegének mantrája
 category: mantra
-sanskrit: Pratítjaszamutpáda Hridaja Mantra
-tibetan: tendrel nyingpo zung
+sanskrit_hu: Pratítjaszamutpáda Hridaja Mantra
+sanskrit_script: प्रतीत्यसमुत्पादहृदयमन्त्र
+tibetan_hu: tendrel nyingpo szung
+tibetan_script: རྟེན་འབྲེལ་སྙིང་པོ་གཟུངས།
 ---
 ÓM JÉ DHARMÁ HÉTU PRABHAVÁ  
 HÉTUM TÉSÁM TATHÁGATÓ HJAVADAT  
 TÉSÁM CSA JÓ NIRÓDHA  
-ÉVAM VÁDÍ MAHÁ SRAMANA JÉ SZVÁHÁ
+ÉVAM VÁDÍ MAHÁ SRAMANA JÉ SZVÁHÁ (3×)
 
 _A függő keletkezés mantrájának jelentése_
 

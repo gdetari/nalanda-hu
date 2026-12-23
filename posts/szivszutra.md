@@ -2,8 +2,10 @@
 title: Szívszútra
 category: szútra
 subtitle: A bölcsesség tökéletességének szútrája
-sanskrit: Árja Bhagavatí Pradzsnyápáramitá Hridaja Szútra
-tibetan: serab nyingpo
+sanskrit_hu: Árja Bhagavatí Pradnyápáramitá Hridaja Szútra
+sanskrit_script: आर्यभगवतीप्रज्ञापारमिताहृदयसूत्र
+tibetan_hu: sérap nyingpo
+tibetan_script: ཤེས་རབ་སྙིང་པོ།
 ---
 Leborulok a nemes Három Ékkő előtt.
 
@@ -34,4 +36,4 @@ Ekkor a Buddha kiemelkedett abból az összpontosításból, és így dicsérte 
 
 Miután a Buddha így szólt, a tiszteletre méltó Sáradvatíputrát, a nemes Avalókitésvara bódhiszattva mahászattvát, az egész gyülekezetet és a világot – isteneivel, embereivel, aszuráival és gandharváival együtt – nagy öröm töltötte el, és mindnyájan magasztalták a Buddha szavait.
 
-*Itt ér véget az Árja Bhagavatí Pradzsnyápáramitá Hridaja Szútra.*
+*Itt ér véget az Árja Bhagavatí Pradnyápáramitá Hridaja Szútra.*

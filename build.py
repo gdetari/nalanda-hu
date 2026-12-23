@@ -37,6 +37,12 @@ def page(title, content, path="/", description=""):
     )
 
 
+def chant(body):
+    """Style a paragraph that holds a line in Tibetan script and its reading on the next line."""
+    return re.sub(r"<p>([\u0f00-\u0fff][^<]*)<br />\s*(?=[^<]*</p>)",
+                  r'<p class="chant"><span class="script" lang="bo">\1</span>', body)
+
+
 def post(source, path, highlighting):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", source.stem):
         raise SystemExit(f"{source.name}: use a lowercase hyphenated filename")
@@ -60,13 +66,17 @@ def post(source, path, highlighting):
         raise SystemExit(f"{source.name}: title is required")
     if category and category not in CATEGORIES:
         raise SystemExit(f"{source.name}: category must be one of: {', '.join(CATEGORIES)}")
-    subtitle, sanskrit, tibetan = field("subtitle"), field("sanskrit"), field("tibetan")
+    subtitle = field("subtitle")
     subline = f'<p class="subtitle">{escape(subtitle)}</p>' if subtitle else ""
-    names = [f"{label} <i>{escape(name)}</i>" for label, name in (("szkt.", sanskrit), ("tib.", tibetan)) if name]
-    original = f'<p class="original">[{",<br>".join(names)}]</p>' if names else ""
+    sources = ""
+    for key, language, label in (("sanskrit", "sa", "szkt."), ("tibetan", "bo", "tib.")):
+        if reading := field(f"{key}_hu"):
+            script = field(f"{key}_script")
+            original = f'<span class="script" lang="{language}">{escape(script)}</span>' if script else ""
+            sources += f'<p class="source">{original}<small>{label}</small> {escape(reading)}</p>'
     byline = f'<p class="author">{escape(author)}</p>' if author else ""
-    body = pandoc(json.dumps(doc), "json", "html5", highlighting)
-    heading = f'<div class="heading"><h1>{escape(title)}</h1>{subline}{original}{byline}</div>'
+    body = chant(pandoc(json.dumps(doc), "json", "html5", "--wrap=none", highlighting))
+    heading = f'<div class="heading">{byline}<h1>{escape(title)}</h1>{subline}{sources}</div>'
     content = f'<article>{heading}<div class="prose">{body}</div></article>'
     return title, category, page(title, content, path, field("description"))
 
@@ -108,6 +118,7 @@ def build():
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "index.html").write_text(html, encoding="utf-8")
     shutil.copyfile(ROOT / "style.css", OUT / "style.css")
+    shutil.copytree(ROOT / "fonts", OUT / "fonts")
     (OUT / ".nojekyll").touch()
     print(f"Built {len(pages) - 1} post(s).")
 

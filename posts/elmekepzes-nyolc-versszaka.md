@@ -1,8 +1,9 @@
 ---
 title: Az elmeképzés nyolc versszaka
 category: vers
-author: Gese Langri Thangpa
-tibetan: lodzsong cik gyema
+author: Gésé Langri Tangpa
+tibetan_hu: lodzsong cik gyéma
+tibetan_script: བློ་སྦྱོང་ཚིག་བརྒྱད་མ།
 ---
 1. Tartsak mindig becsben minden érző lényt  
    azzal az elhatározással, hogy javukra elérem  
@@ -29,17 +30,17 @@ tibetan: lodzsong cik gyema
    vállaljam magamra a vereséget,\
    a győzelmet pedig ajánljam fel másoknak.
 
-7. Ha valaki, akin segítettem,\
+6. Ha valaki, akin segítettem,\
    vagy akihez nagy reményeket fűztem,\
    kegyetlenül bánik velem,\
    akkor is tekintsem drága tanítómnak.
 
-8. Röviden: közvetlenül és közvetve is\
+7. Röviden: közvetlenül és közvetve is\
    ajánljak fel minden anyámnak jót és örömet,\
    anyáim minden bántalmát és fájdalmát pedig\
    csendben vállaljam magamra.
 
-9. Ne ejtsen foltot mindezen\
+8. Ne ejtsen foltot mindezen\
    a nyolc világi szempont,\
    és felismerve, hogy minden jelenség káprázat,\
    kötődés nélkül szabaduljak fel a béklyók alól.

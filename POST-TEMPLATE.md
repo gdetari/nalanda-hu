@@ -1,11 +1,19 @@
 ---
 title: "Your post title"
 subtitle: "Optional second line of the title."
-sanskrit: "Optional Sanskrit title, shown under the title as [szkt. ...]."
-tibetan: "Optional Tibetan title, shown under the title as [tib. ...]."
-author: "Optional author, shown under the title on the right."
+sanskrit_hu: "Optional Sanskrit title in Hungarian phonetic spelling, shown under the title after szkt."
+sanskrit_script: "Optional Sanskrit title in Devanagari, shown above the reading."
+# Follow TIBETI-ATIRAS.md and TIBETI-EGYBEIRAS.md for Tibetan readings in titles, subtitles and prayer lines.
+tibetan_hu: "Optional Tibetan title in Hungarian phonetic spelling, shown after tib. Example — sérap nyingpo."
+tibetan_script: "Optional Tibetan title in Tibetan script, shown above the reading. Example — ཤེས་རབ་སྙིང་པོ།"
+author: "Optional author, shown in small capitals above the title."
 category: tanítás  # szútra, mantra, vers or tanítás
 description: "Optional one-sentence summary."
 ---
 
 Write here.
+
+A chanted line is its own paragraph: the Tibetan script, two spaces at the end, then the reading in capitals, one syllable at a time.
+
+དམིགས་མེད་བརྩེ་བའི་གཏེར་ཆེན་སྤྱན་རས་གཟིགས།  
+MIK MÉ CÉ VÉ TER CSEN CSEN RÉ SZIK
