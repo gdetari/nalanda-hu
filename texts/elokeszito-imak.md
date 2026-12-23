@@ -142,7 +142,7 @@ minden érző lény javára.
 
 ## A függő keletkezés lényegének mantrája
 
-[प्रतीत्यसमुत्पादहृदयमन्त्र szkt. pratítjaszamutpáda hridaja mantra, རྟེན་འབྲེལ་སྙིང་པོ་གཟུངས། tib. tendrel nyingpo szung]
+[szkt. pratítjaszamutpáda hridaja mantra, tib. tendrel nyingpo szung]
 
 ये धर्मा हेतुप्रभवा  
 (ÓM) JÉ DHARMÁ HÉTU PRABHAVÁ
@@ -198,9 +198,9 @@ nem keletkezik, nem szűnik meg, természete a tér,\
 saját magasztos bölcsességgel fogható fel –\
 leborulok a három idő buddháinak anyja előtt.
 
-## Négy Pecsét
+## A Buddha tanításának négy pecsétje
 
-[चतुर्लक्षण szkt. csaturlaksana, ཆོས་ཀྱི་སྡོམ་བཞི། tib. csö kji dom si]
+[szkt. csaturlaksana, tib. csö kji dom si]
 
 འདུས་བྱས་ཐམས་ཅད་མི་རྟག་པ།  
 DÜ DZSÉ TAM CSÉ MI TAK PA
@@ -272,7 +272,7 @@ az ahogyanság igazságának tanításával szabadítja meg a lényeket.¹²
 
 ## Útmutatás a négy ragaszkodás elhagyásához¹³
 
-[ཞེན་པ་བཞི་བྲལ། tib. senpa si drel]
+[tib. senpa si drel]
 
 ཚེ་འདི་ལ་ཞེན་ན་ཆོས་པ་མིན།  
 CÉ DI LA SEN NA CSÖ PA MIN

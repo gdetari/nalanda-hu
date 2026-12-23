@@ -1,5 +1,5 @@
 ---
-title: Négy Pecsét
+title: A Buddha tanításának négy pecsétje
 category: tanítás
 ---
 1. Minden összetett dolog állandótlan.

@@ -133,10 +133,10 @@ if(fs.existsSync(comparison)) {
   const page=read(comparison);
   // Compare each cited title with the guide, excluding the archived first translation.
   const notesText=full.split('## Jegyzetek')[1];
-  const noteTitles=[...notesText.matchAll(/\*([^*\n]+)\*.*?\btib\. /g)];
+  const noteTitles=[...notesText.matchAll(/\*([^*\n]+)\*.*?\btib\. ([^\]\n]+)\]/g)];
   assert(noteTitles.length>=9);
-  const expectedReadings=noteTitles.map(([,title])=>{
-    const entry=titles.find(([label])=>label===title);
+  const expectedReadings=noteTitles.map(([,title,reading])=>{
+    const entry=titles.find(([label,,hu])=>label===title&&hu===reading);
     assert(entry,'Missing Tibetan title in guide: '+title);
     return entry[2];
   });
@@ -149,7 +149,7 @@ if(fs.existsSync(comparison)) {
   const bodyReadings=[...full.matchAll(/^## (.+?)[⁰¹²³⁴⁵⁶⁷⁸⁹]*\n\n\[.*?tib\. (.+?)\]$/gm)];
   assert.equal(bodyReadings.length,3);
   for(const [,title,reading] of bodyReadings)
-    assert.equal(reading,titles.find(([label])=>title===label)?.[2],title);
+    assert(titles.some(([label,,hu])=>label===title&&hu===reading),title);
   for(let n=4;n<=14;n++) {
     assert.equal(endnotes.split('id="n'+n+'"').length,2);
     assert(page.includes('href="#n'+n+'"'));
