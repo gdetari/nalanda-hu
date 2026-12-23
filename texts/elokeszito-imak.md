@@ -308,8 +308,6 @@ minden irány buddháit:\
 gyújtsák meg a dharma lámpását\
 a szenvedés sötétjében tévelygő lényeknek.¹⁴
 
-***
-
 བྱང་ཆུབ་མཆོག་གི་སེམས་ནི་བསྐྱེད་བགྱིས་ནས།  
 DZSANG CSUP CSOK GI SZEM NI KJÉ GYI NÉ
 
