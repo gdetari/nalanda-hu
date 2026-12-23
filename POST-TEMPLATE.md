@@ -1,7 +1,7 @@
 ---
 title: "Your post title"
 subtitle: "Optional second line of the title."
-sanskrit_hu: "Optional Sanskrit title in Hungarian phonetic spelling, shown under the title after szkt."
+sanskrit_hu: "Optional Sanskrit title in lowercase Hungarian phonetic spelling, shown under the title after szkt."
 sanskrit_script: "Optional Sanskrit title in Devanagari, shown above the reading."
 # Follow TIBETI-ATIRAS.md and TIBETI-EGYBEIRAS.md for Tibetan readings in titles, subtitles and prayer lines.
 tibetan_hu: "Optional Tibetan title in Hungarian phonetic spelling, shown after tib. Example — sérap nyingpo."

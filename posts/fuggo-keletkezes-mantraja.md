@@ -1,7 +1,7 @@
 ---
 title: A függő keletkezés lényegének mantrája
 category: mantra
-sanskrit_hu: Pratítjaszamutpáda Hridaja Mantra
+sanskrit_hu: pratítjaszamutpáda hridaja mantra
 sanskrit_script: प्रतीत्यसमुत्पादहृदयमन्त्र
 tibetan_hu: tendrel nyingpo szung
 tibetan_script: རྟེན་འབྲེལ་སྙིང་པོ་གཟུངས།

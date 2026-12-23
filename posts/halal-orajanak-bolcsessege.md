@@ -1,7 +1,7 @@
 ---
 title: "A nemes mahájána szútra: „A halál órájának magasztos bölcsessége”"
 category: szútra
-sanskrit_hu: Árja Atjajadnyána Náma Mahájána Szútra
+sanskrit_hu: árja atjajadnyána náma mahájána szútra
 sanskrit_script: आर्यात्ययज्ञाननाममहायानसूत्र
 tibetan_hu: pakpa daka jésé sé dzsava tekpa csenpö do
 tibetan_script: འཕགས་པ་འདའ་ཀ་ཡེ་ཤེས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
