@@ -78,14 +78,14 @@ h3 { font-size: 1.3rem; }
 .source .script { margin-inline: auto; font-size: 1.75rem; line-height: 1.65; }
 .source .script:lang(sa) { font-size: 1.9rem; }
 .source small { font-size: .85em; font-style: normal; }
-.chant { font-size: .95rem; line-height: 1.4; letter-spacing: .04em; }
+.chant { font-size: 1rem; line-height: 1.4; letter-spacing: .04em; }
 .chant .script { font-size: 1.25rem; font-weight: 400; line-height: 1.75; }
 .prose .chant { margin-block: 1rem; }
 .prose .chant + p:not(.chant) { margin-top: 2.2rem; }
 @media (max-width: 480px) {
   .source .script { font-size: 1.4rem; }
   .source .script:lang(sa) { font-size: 1.5rem; }
-  .chant { font-size: .82rem; letter-spacing: .02em; }
+  .chant { font-size: .875rem; letter-spacing: .02em; }
   .chant .script { font-size: 1.08rem; }
 }
 
