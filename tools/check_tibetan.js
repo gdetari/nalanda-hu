@@ -68,10 +68,10 @@ for(const [hu,w] of names) check(w,hu,true);
 assert.equal(readPrayer("padma 'byung gnas",false,true).text,'[padma] Dzsungné');
 // Words and names that the rules and the embedded word list give on their own.
 for(const [w,hu,name] of read('tools/check_words.tsv').trim().split('\n').map(row=>row.split('\t'))) check(w,hu,!!name);
-const posts=fs.readdirSync('posts').filter(f=>f.endsWith('.md')).map(f=>read('posts/'+f));
+const texts=fs.readdirSync('texts').filter(f=>f.endsWith('.md')).map(f=>read('texts/'+f));
 let titleCount=0,chantCount=0;
-for(const post of posts) {
-  const field=key=>post.match(new RegExp(`^${key}: (.+)$`,'m'))?.[1];
+for(const text of texts) {
+  const field=key=>text.match(new RegExp(`^${key}: (.+)$`,'m'))?.[1];
   const title=field('title'),subtitle=field('tibetan_hu'),script=field('tibetan_script');
   if(subtitle) {
     assert.equal(subtitle,titles.find(([label])=>title.includes(label))?.[2],title);
@@ -79,9 +79,9 @@ for(const post of posts) {
   }
   // Tibetan script must give the reading printed below it.
   if(script) assert.equal(readPrayer(script).text,subtitle,script);
-  const lines=post.split('\n').map(s=>s.trim());
+  const lines=text.split('\n').map(s=>s.trim());
   for(const [i,line] of lines.entries()) if(/^[\u0f00-\u0fff]/.test(line)) {
-    assert.equal(lines[i+1],chant(readPrayer(line,true).text),line);
+    assert.equal(lines[i+1].replace(' (3×)',''),chant(readPrayer(line,true).text),line);
     chantCount++;
   }
 }
@@ -112,17 +112,48 @@ for(const [index,[name,rows]] of verses.entries()) {
   prayers.push(readings.map(row=>row[1]));
 }
 const mantra=prayers.pop();
-for(const file of ['posts/migcema-mantra.md','draft/Migcema_mantra_atiras_HU.md','draft/Migcema_mantra_HU_jegyzetekkel.md']) {
+for(const file of ['texts/migcema-mantra.md','draft/Migcema_mantra_atiras_HU.md','draft/Migcema_mantra_HU_jegyzetekkel.md']) {
   if(file.startsWith('draft/')&&!fs.existsSync(file)) continue;
   const text=read(file);
   for(const line of mantra) assert(text.includes(line),file+' '+line);
 }
-const prelim='draft/Elokeszito_imak_csiszolt_HU.md';
-if(fs.existsSync(prelim)) {
-  const full=read(prelim);
-  const lines=full.split('\n').filter(s=>s.startsWith('_')).map(s=>s.replace(/^_|_\\?$/g,''));
-  assert.deepEqual(lines,prayers.flat());
-  const page=read('draft/Elokeszito_imak_csiszolt_osszevetes.html');
+// The comparison page is a draft that exists only on Gabor's computer.
+const comparison='draft/Elokeszito_imak_osszevetes.html';
+if(fs.existsSync(comparison)) {
+  const full=read('texts/elokeszito-imak.md').replace(/^---\ntitle: (.+)\n[^]*?\n---\n/,'# $1\n\n');
+  // Each recited line stands under its Tibetan script, which must give the same reading.
+  const recited=text=>{
+    const lines=text.split('\n').map(s=>s.trim());
+    return lines.flatMap((line,i)=>{
+      if(!/^[\u0f00-\u0fff]/.test(line)) return [];
+      assert.equal(lines[i+1].replace(' (3×)',''),chant(readPrayer(line,true).text),line);
+      return [lines[i+1]];
+    });
+  };
+  const page=read(comparison);
+  // Compare each cited title with the guide, excluding the archived first translation.
+  const notesText=full.split('## Jegyzetek')[1];
+  const noteTitles=[...notesText.matchAll(/\*([^*\n]+)\*.*?\btib\. /g)];
+  assert(noteTitles.length>=9);
+  const expectedReadings=noteTitles.map(([,title])=>{
+    const entry=titles.find(([label])=>label===title);
+    assert(entry,'Missing Tibetan title in guide: '+title);
+    return entry[2];
+  });
+  const readingsInNotes=text=>[...text.matchAll(/\btib\. ([^\]\n]+)\]/g)].map(m=>m[1]);
+  const endnotes=page.split('<section id="end"')[1].split('</section>')[0]
+    .replace(/<div class="former">.*?<\/div>/gs,'');
+  assert.deepEqual(readingsInNotes(endnotes),expectedReadings);
+  const reused=['fuggo-keletkezes-mantraja','negy-pecset'].map(slug=>
+    read('texts/'+slug+'.md').split(/\n---\n/)[1].trimEnd());
+  const bodyReadings=[...full.matchAll(/^## (.+?)[⁰¹²³⁴⁵⁶⁷⁸⁹]*\n\n\[.*?tib\. (.+?)\]$/gm)];
+  assert.equal(bodyReadings.length,3);
+  for(const [,title,reading] of bodyReadings)
+    assert.equal(reading,titles.find(([label])=>title===label)?.[2],title);
+  for(let n=4;n<=14;n++) {
+    assert.equal(endnotes.split('id="n'+n+'"').length,2);
+    assert(page.includes('href="#n'+n+'"'));
+  }
   const controls={};
   const preview={body:{classList:{toggle(){}}},documentElement:{style:{}},
     getElementById:k=>controls[k]??={checked:true},querySelector:()=>({offsetHeight:0})};
@@ -132,8 +163,10 @@ if(fs.existsSync(prelim)) {
     controls.phon.checked=phon;
     controls.notes.checked=notes;
     const output=exportText();
-    for(const line of lines) assert.equal(output.includes(line),phon,line);
-    assert.equal(output.includes('⁹'),notes);
+    assert.deepEqual(recited(output),phon?prayers.flat():[]);
+    assert.equal(output.includes('¹⁴'),notes);
+    for(const text of reused) assert(output.includes(text),'Published prayer text changed');
+    assert.deepEqual(readingsInNotes(output.split('## Jegyzetek')[1]||''),notes?expectedReadings:[]);
   }
 }
-console.log('OK · '+groupEntries.length+' entries · '+posts.length+' posts · '+names.length+' names · '+titleCount+' subtitles · '+(prayers.flat().length+mantra.length)+' prayer lines · '+chantCount+' lines in Tibetan script in the posts');
+console.log('OK · '+groupEntries.length+' entries · '+texts.length+' texts · '+names.length+' names · '+titleCount+' subtitles · '+(prayers.flat().length+mantra.length)+' prayer lines · '+chantCount+' lines in Tibetan script in the texts');

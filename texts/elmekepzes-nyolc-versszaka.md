@@ -1,6 +1,6 @@
 ---
 title: Az elmeképzés nyolc versszaka
-category: vers
+category: ima
 author: Gésé Langri Tangpa
 tibetan_hu: lodzsong cik gyéma
 tibetan_script: བློ་སྦྱོང་ཚིག་བརྒྱད་མ།

@@ -11,6 +11,7 @@ Ez az útmutató a tibeti imák, címek és nevek magyar kiejtés szerinti írá
 3. A szögletes zárójelben maradó rész nem tibeti szótag, hanem többnyire szanszkrit. Azt a szanszkrit írásmódja szerint írd.
 4. **Recitált sor:** szótagonként, csupa nagybetűvel írd (*MIK MÉ CÉ VÉ TER CSEN*). Minden más tibeti szöveget egybeírva, kisbetűvel közölj. Az átíróban a recitált sorhoz jelöld be a „Recitáláshoz” beállítást.
 5. Ha a tibeti íráskép is szerepel, az álljon felül, és alatta az olvasat. Őrizd meg a forrás sorait és címváltozatát. Az ismétlésszám az utolsó sor végén áll.
+6. **Lábjegyzetek és végjegyzetek.** A magyar jegyzetekben is mindig az útmutató szerint írd át a tibeti szöveget. A „tib.” jelzés után a magyar olvasat álljon (például *tib. uma cava sérap*). Az új műcímeket vedd fel a rögzített címek táblázatába.
 
 ## Mit írunk egybe?
 
@@ -103,6 +104,14 @@ Ezek a szabályok csak szó belsejében érvényesek.
 | Mikcéma-mantra | dmigs brtse ma | mikcéma |
 | Drágakőfüzér | rin chen phreng ba | rincsen trengva |
 | A középút alapvető bölcsessége | dbu ma rtsa ba shes rab | uma cava sérap |
+| A világos felismerés ékessége | mngon par rtogs pa’i rgyan | ngönpar tokpé gyen |
+| A mérvadó megismerés összefoglalása | tshad ma kun las btus pa | céma kün lé tüpa |
+| A mérvadó megismerés kifejtése | tshad ma rnam ’grel | céma namdrel |
+| A teljes játék | rgya cher rol pa | gya cser rölpa |
+| Négy Pecsét | chos kyi sdom bzhi | csö kji dom si |
+| A Buddha tanításának négy pecsétje | lta ba bka’ rtags kyi phyag rgya bzhi | tava ka tak kji csakgya si |
+| Útmutatás a négy ragaszkodás elhagyásához | zhen pa bzhi bral | senpa si drel |
+| Útmutató a bódhiszattva életmódjához | byang chub sems dpa’i spyod pa la ’jug pa | dzsangcsup szempé csöpa la dzsukpa |
 | Négyszáz versszak a középútról | bzhi brgya pa | sigyapa |
 | Az összpontosítás királya | ting nge ’dzin gyi rgyal po’i mdo | tingngendzin gyi gyelpö do |
 
@@ -113,6 +122,7 @@ Ezek a szabályok csak szó belsejében érvényesek.
 | Kelszang Gyaco | bskal bzang rgya mtsho |
 | Dzsécün Rendava Sönnu Lodrö | rje btsun red mda’ ba gzhon nu blo gros |
 | Dordzsé Dramdül | rdo rje dgra ’dul |
+| Szacsen Kün-ga Nyingpo | sa chen kun dga’ snying po |
 
 ## Források
 

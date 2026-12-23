@@ -1,6 +1,6 @@
 ---
 title: Minden jó tulajdonság alapja
-category: vers
+category: ima
 author: Congkhapa láma
 tibetan_hu: jönten kün sir gyurma
 tibetan_script: ཡོན་ཏན་ཀུན་གཞིར་གྱུར་མ།
@@ -41,7 +41,7 @@ tibetan_script: ཡོན་ཏན་ཀུན་གཞིར་གྱུར་�
    képezzem magam, s vállaljam felszabadításuk terhét.
 
 8. Ha nem gyakorlom a háromféle erkölcsi fegyelmet,\
-   a bódhicsittát felkeltve sem világosodom meg.\
+   a bódhicsittát felébresztve sem világosodom meg.\
    Áldj meg, hogy ezt tisztán látva\
    minden erőmmel megtartsam a bódhiszattva-fogadalmakat.
 

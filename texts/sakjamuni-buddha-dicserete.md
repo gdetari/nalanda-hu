@@ -1,6 +1,6 @@
 ---
 title: Sákjamuni Buddha dicsérete
-category: vers
+category: ima
 tibetan_hu: gyüncsak szumpa
 tibetan_script: རྒྱུན་ཆགས་གསུམ་པ།
 ---

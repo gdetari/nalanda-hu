@@ -1,4 +1,4 @@
-"""Build dist/ from the Markdown posts in posts/."""
+"""Build dist/ from the Markdown files in texts/."""
 from html import escape
 import json
 import os
@@ -59,14 +59,14 @@ def chant(body):
     return re.sub(r"<p>([\u0900-\u097f\u0f00-\u0fff][^<]*)<br />\s*(?=[^<]*</p>)", style, body)
 
 
-def post(source, path, highlighting):
+def text_page(source, path, highlighting):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", source.stem):
         raise SystemExit(f"{source.name}: use a lowercase hyphenated filename")
     doc = json.loads(pandoc(source.read_text(encoding="utf-8"), MARKDOWN, "json"))
     meta = doc["meta"]
     doc["meta"] = {}
     if meta.get("draft", {}).get("c") is True:
-        raise SystemExit(f"{source.name}: draft is in posts/. Move it outside posts/ before publishing.")
+        raise SystemExit(f"{source.name}: draft is in texts/. Move it outside texts/ before publishing.")
 
     def field(key):
         value = meta.get(key, {"t": "MetaString", "c": ""})
@@ -94,7 +94,7 @@ def post(source, path, highlighting):
     body = chant(pandoc(json.dumps(doc), "json", "html5", "--wrap=none", highlighting))
     heading = f'<div class="heading">{byline}<h1>{escape(title)}</h1>{subline}{sources}</div>'
     content = f'<article>{heading}<div class="prose">{body}</div></article>'
-    return title, category, page(title, content, path, field("description"))
+    return title, category, field("tibetan_script"), page(title, content, path, field("description"))
 
 
 def homepage(groups):
@@ -107,11 +107,11 @@ def homepage(groups):
         links = "".join(link for _, link in sorted(entries))
         sections.append(f'<ul class="entries">{links}</ul>')
     intro = f'<p>{escape(SITE["description"])}</p>' if SITE["description"] else ""
-    return page(SITE["title"], intro + ("".join(sections) or "<p>No posts yet.</p>"))
+    return page(SITE["title"], intro + ("".join(sections) or "<p>No texts yet.</p>"))
 
 
 def shrink_fonts(text):
-    """Keep only the letters that the posts use. Without fontTools the site gets the full fonts."""
+    """Keep only the letters that the texts use. Without fontTools the site gets the full fonts."""
     for script, letters in FONTS.items():
         used = "".join(sorted(set(re.findall(letters, text))))
         if subset and used:
@@ -124,13 +124,14 @@ def build():
     highlighting = "--syntax-highlighting=none" if b"--syntax-highlighting" in options else "--no-highlight"
     pages = {}
     groups = {name: [] for name in [*CATEGORIES, ""]}
-    for source in sorted((ROOT / "posts").glob("*.md")):
+    for source in sorted((ROOT / "texts").glob("*.md")):
         if source.is_symlink() or not source.is_file():
             continue
         path = f"/texts/{source.stem}/"
-        title, category, html = post(source, path, highlighting)
+        title, category, tibetan, html = text_page(source, path, highlighting)
         pages[path] = html
-        link = f'<li><a href="{BASE}{path}">{escape(title)}</a></li>'
+        script = f'<span class="script" lang="bo">{escape(tibetan)}</span>' if tibetan else ""
+        link = f'<li><a href="{BASE}{path}">{script}{escape(title)}</a></li>'
         groups[category].append((title.casefold(), link))
     pages["/"] = homepage(groups)
 
@@ -147,7 +148,7 @@ def build():
         shutil.copytree(ROOT / folder, OUT / folder)
     shrink_fonts("".join(pages.values()))
     (OUT / ".nojekyll").touch()
-    print(f"Built {len(pages) - 1} post(s).")
+    print(f"Built {len(pages) - 1} text(s).")
 
 
 if __name__ == "__main__":
