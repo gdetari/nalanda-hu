@@ -108,8 +108,8 @@ Ezek a szabályok csak szó belsejében érvényesek.
 | A mérvadó megismerés összefoglalása | tshad ma kun las btus pa | céma kün lé tüpa |
 | A mérvadó megismerés kifejtése | tshad ma rnam ’grel | céma namdrel |
 | A teljes játék | rgya cher rol pa | gya cser rölpa |
-| A Buddha tanításának négy pecsétje | chos kyi sdom bzhi | csö kji dom si |
-| A Buddha tanításának négy pecsétje | lta ba bka’ rtags kyi phyag rgya bzhi | tava ka tak kji csakgya si |
+| Buddha tanításának négy pecsétje | chos kyi sdom bzhi | csö kji dom si |
+| Buddha tanításának négy pecsétje | lta ba bka’ rtags kyi phyag rgya bzhi | tava ka tak kji csakgya si |
 | Útmutatás a négy ragaszkodás elhagyásához | zhen pa bzhi bral | senpa si drel |
 | Útmutató a bódhiszattva életmódjához | byang chub sems dpa’i spyod pa la ’jug pa | dzsangcsup szempé csöpa la dzsukpa |
 | Négyszáz versszak a középútról | bzhi brgya pa | sigyapa |

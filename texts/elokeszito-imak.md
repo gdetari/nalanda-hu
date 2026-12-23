@@ -198,7 +198,7 @@ nem keletkezik, nem szűnik meg, természete a tér,\
 saját magasztos bölcsességgel fogható fel –\
 leborulok a három idő buddháinak anyja előtt.
 
-## A Buddha tanításának négy pecsétje
+## Buddha tanításának négy pecsétje
 
 [szkt. csaturlaksana, tib. csö kji dom si]
 
@@ -343,7 +343,7 @@ váljak buddhává minden érző lény javára!
 
 ¹⁰ A Buddha nem sokkal megvilágosodása után jutott erre az elhatározásra, amint azt *A teljes játék* című szútra [szkt. lalitavisztara-szútra, tib. gya cser rölpa] elbeszéli. Szavaival annak a végső valóságnak a mélységét hangsúlyozta, amelyet felismert.
 
-¹¹ *A Buddha tanításának négy pecsétje* [szkt. csaturlaksana, tib. tava ka tak kji csakgya si]. E négy ismertetőjegy, más néven pecsét különbözteti meg a Buddha tanítását más tanításoktól.
+¹¹ *Buddha tanításának négy pecsétje* [szkt. csaturlaksana, tib. tava ka tak kji csakgya si]. E négy ismertetőjegy, más néven pecsét különbözteti meg a Buddha tanítását más tanításoktól.
 
 ¹² Az idézet forrása *Az összpontosítás királya* című szútra [tib. tingngendzin gyi gyelpö do].
 
