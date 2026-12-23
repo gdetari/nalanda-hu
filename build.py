@@ -8,12 +8,18 @@ import shutil
 import subprocess
 from urllib.parse import urlsplit
 
+try:
+    import brotli  # noqa: F401 (fontTools needs it to write WOFF2)
+    from fontTools.subset import main as subset
+except ImportError:
+    subset = None
+
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "dist"
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 TEMPLATE = (ROOT / "page.html").read_text(encoding="utf-8")
 CATEGORIES = SITE.get("categories", [])
-FONTS = {"tibetan": "[\u0f00-\u0fff]", "devanagari": "[\u0900-\u097f]"}
+FONTS = {"tibetan": "[\u0f00-\u0fff]", "devanagari": "[\u0900-\u097f\u200c\u200d]"}
 MARKDOWN = "commonmark_x-raw_html-raw_attribute-fenced_divs-bracketed_spans"
 BASE_URL = os.getenv("SITE_BASE_URL", "").rstrip("/")
 url = urlsplit(BASE_URL)
@@ -100,6 +106,15 @@ def homepage(groups):
     return page(SITE["title"], intro + ("".join(sections) or "<p>No posts yet.</p>"))
 
 
+def shrink_fonts(text):
+    """Keep only the letters that the posts use. Without fontTools the site gets the full fonts."""
+    for script, letters in FONTS.items():
+        used = "".join(sorted(set(re.findall(letters, text))))
+        if subset and used:
+            name = f"fonts/noto-serif-{script}.woff2"
+            subset([str(ROOT / name), f"--text={used}", "--flavor=woff2", f"--output-file={OUT / name}"])
+
+
 def build():
     options = subprocess.check_output(["pandoc", "--help"])
     highlighting = "--syntax-highlighting=none" if b"--syntax-highlighting" in options else "--no-highlight"
@@ -126,6 +141,7 @@ def build():
     shutil.copyfile(ROOT / "style.css", OUT / "style.css")
     for folder in ("fonts", "images"):
         shutil.copytree(ROOT / folder, OUT / folder)
+    shrink_fonts("".join(pages.values()))
     (OUT / ".nojekyll").touch()
     print(f"Built {len(pages) - 1} post(s).")
 
