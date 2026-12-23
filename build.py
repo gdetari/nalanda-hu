@@ -52,9 +52,11 @@ def page(title, content, path="/", description=""):
 
 
 def chant(body):
-    """Style a paragraph that holds a line in Tibetan script and its reading on the next line."""
-    return re.sub(r"<p>([\u0f00-\u0fff][^<]*)<br />\s*(?=[^<]*</p>)",
-                  r'<p class="chant"><span class="script" lang="bo">\1</span>', body)
+    """Style a paragraph that holds a line in Tibetan or Sanskrit script and its reading on the next line."""
+    def style(match):
+        language = "bo" if match[1] >= "\u0f00" else "sa"
+        return f'<p class="chant"><span class="script" lang="{language}">{match[1]}</span>'
+    return re.sub(r"<p>([\u0900-\u097f\u0f00-\u0fff][^<]*)<br />\s*(?=[^<]*</p>)", style, body)
 
 
 def post(source, path, highlighting):

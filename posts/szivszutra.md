@@ -28,7 +28,8 @@ Ezért a bölcsesség tökéletességének mantráját, a nagy tudás mantrájá
 
 A bölcsesség tökéletességének mantrája így hangzik:
 
-> **TADJATHÁ (ÓM) GATÉ GATÉ PÁRAGATÉ PÁRASZAMGATÉ BÓDHI SZVÁHÁ**
+तद्यथा गते गते पारगते पारसंगते बोधि स्वाहा  
+TADJATHÁ (ÓM) GATÉ GATÉ PÁRAGATÉ PÁRASZAMGATÉ BÓDHI SZVÁHÁ
 
 Sáriputra, így képezze magát a bódhiszattva mahászattva a bölcsesség mély tökéletességében.”
 

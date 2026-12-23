@@ -13,7 +13,7 @@ description: "Optional one-sentence summary."
 
 Write here.
 
-A chanted line is its own paragraph: the Tibetan script, two spaces at the end, then the reading in capitals, one syllable at a time.
+A chanted line is its own paragraph: the Tibetan or Sanskrit script, two spaces at the end, then the reading in capitals. Tibetan is written one syllable at a time.
 
 དམིགས་མེད་བརྩེ་བའི་གཏེར་ཆེན་སྤྱན་རས་གཟིགས།  
 MIK MÉ CÉ VÉ TER CSEN CSEN RÉ SZIK
