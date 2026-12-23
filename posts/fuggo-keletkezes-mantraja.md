@@ -6,9 +6,16 @@ sanskrit_script: प्रतीत्यसमुत्पादहृदयम
 tibetan_hu: tendrel nyingpo szung
 tibetan_script: རྟེན་འབྲེལ་སྙིང་པོ་གཟུངས།
 ---
-ÓM JÉ DHARMÁ HÉTU PRABHAVÁ  
-HÉTUM TÉSÁM TATHÁGATÓ HJAVADAT  
-TÉSÁM CSA JÓ NIRÓDHA  
+ये धर्मा हेतुप्रभवा  
+ÓM JÉ DHARMÁ HÉTU PRABHAVÁ
+
+हेतुं तेषां तथागतो ह्यवदत्  
+HÉTUM TÉSÁM TATHÁGATÓ HJAVADAT
+
+तेषां च यो निरोध  
+TÉSÁM CSA JÓ NIRÓDHA
+
+एवंवादी महाश्रमणः  
 ÉVAM VÁDÍ MAHÁ SRAMANA JÉ SZVÁHÁ (3×)
 
 _A függő keletkezés mantrájának jelentése_
