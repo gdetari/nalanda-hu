@@ -114,6 +114,7 @@ Ezek a szabályok csak szó belsejében érvényesek.
 | Útmutató a bódhiszattva életmódjához | byang chub sems dpa’i spyod pa la ’jug pa | dzsangcsup szempé csöpa la dzsukpa |
 | Négyszáz versszak a középútról | bzhi brgya pa | sigyapa |
 | Az összpontosítás királya | ting nge ’dzin gyi rgyal po’i mdo | tingngendzin gyi gyelpö do |
+| Az imák királya | ’phags pa bzang po spyod pa’i smon lam gyi rgyal po | pakpa szangpo csöpé mönlam gyi gyelpo |
 
 | Név a magyar szövegben | Wylie |
 |---|---|

@@ -17,3 +17,11 @@ A chanted line is its own paragraph: the Tibetan or Sanskrit script, two spaces 
 
 དམིགས་མེད་བརྩེ་བའི་གཏེར་ཆེན་སྤྱན་རས་གཟིགས།  
 MIK MÉ CÉ VÉ TER CSEN CSEN RÉ SZIK
+
+The Sanskrit or Tibetan title of a section goes below its heading, each in its own paragraph, and looks like the one under the page title.
+
+## Section title
+
+szkt. hridaja
+
+tib. nyingpo

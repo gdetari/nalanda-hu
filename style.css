@@ -75,6 +75,8 @@ h3 { font-size: 1.3rem; }
 .chant { font-size: 1rem; line-height: 1.4; letter-spacing: .04em; }
 .chant .script { font-size: 1.25rem; font-weight: 400; line-height: 1.75; }
 .prose .chant { margin-block: 1rem; }
+.prose .source { margin-block: .3rem; }
+.prose .source + p:not(.source) { margin-top: 1.4rem; }
 .prose .chant + p:not(.chant) { margin-top: 2.2rem; }
 
 /* The main page: one leaf for each text, grouped by category. */

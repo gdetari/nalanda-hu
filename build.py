@@ -70,6 +70,11 @@ def chant(body):
     return re.sub(r"<p>([\u0900-\u097f\u0f00-\u0fff][^<]*)<br />\s*(?=[^<]*</p>)", style, body)
 
 
+def sources(body):
+    """Style a paragraph that holds a Sanskrit or Tibetan title like the ones under the title of a page."""
+    return re.sub(r"<p>(szkt\.|tib\.)\s", r'<p class="source"><small>\1</small> ', body)
+
+
 def read_fields(source):
     def stop(message):
         raise SystemExit(f"{source.name}: {message}")
@@ -93,7 +98,7 @@ def text_page(source, fields, path):
         if reading := fields[f"{key}_hu"]:
             script = element(f'<span class="script" lang="{language}">{{}}</span>', fields[f"{key}_script"])
             heading += f'<p class="source">{script}<small>{label}</small> {escape(reading)}</p>'
-    body = chant(pandoc(source, "html5"))
+    body = sources(chant(pandoc(source, "html5")))
     content = f'<article><div class="heading">{heading}</div><div class="prose">{body}</div></article>'
     return page(fields["title"], content, path, fields["description"])
 
