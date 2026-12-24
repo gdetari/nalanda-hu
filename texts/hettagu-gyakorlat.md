@@ -2,7 +2,8 @@
 title: Héttagú gyakorlat
 subtitle: Részlet Az imák királyából – Rendkívüli törekvés Szamantabhadra gyakorlatának követésére
 category: ima
-sanskrit_hu: szamantabhadracsarjá pranidhánarádzsa
+sanskrit_hu: szamantabhadra csarjá pranidhána rádzsa
+sanskrit_script: समन्तभद्रचर्याप्रणिधानराज
 tibetan_hu: pakpa szangpo csöpé mönlam gyi gyelpo
 tibetan_script: འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ།
 ---
