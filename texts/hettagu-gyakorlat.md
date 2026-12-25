@@ -14,10 +14,10 @@ Leborulok az ifjú, nemes Mandzsusrí előtt.
    jelenben, múltban és jövőben\
    a tíz irány világaiban szabadságba lépők –\
    testemmel, beszédemmel és őszinte elmémmel\
-   leborulok mindnyájatok előtt.
+   borulok le mindnyájatok előtt.
 
 2. Valóságosként megjelenített buddhák,\
-   a bódhiszattva-útra irányuló törekvésem erejével,\
+   a bódhiszattva-útba vetett törekvésem erejével,\
    annyi testtel, ahány részecske alkotja a világot,\
    mély tisztelettel borulok le mindnyájatok előtt.
 
@@ -28,12 +28,12 @@ Leborulok az ifjú, nemes Mandzsusrí előtt.
 
 4. Dicséretetek kimeríthetetlen óceánjával,\
    hangom árnyalatainak zengő óceánjával\
-   megéneklem a buddhák lenyűgöző kiválóságát,\
+   éneklem meg a buddhák lenyűgöző kiválóságát,\
    s dicsőítelek mindnyájatokat, Szugaták.
 
 5. Gyönyörű virágokat és fejedelmi füzéreket,\
    édes muzsikát, illatos olajokat és díszernyőket,\
-   ragyogó mécseseket és fenséges füstölőt\
+   ragyogó mécseseket és fenséges tömjént\
    ajánlok fel nektek, Győzedelmesek.
 
 6. Szép öltözékeket és finom illatszereket,\
@@ -57,16 +57,16 @@ Leborulok az ifjú, nemes Mandzsusrí előtt.
    s minden vándorló lény valamennyi érdemének.
 
 10. Tíz irány világainak ragyogó lámpásai,\
-    akik a megvilágosodás fokozatain át elértétek a buddhák mindentudását,\
+    akik a megvilágosodás fokain át elértétek a buddhák mindentudását,\
     oltalmazóim, mindnyájatokat kérlek:\
     forgassátok meg a felülmúlhatatlan dharmakereket!
 
 11. Összetett kézzel, szívem mélyéből kérlek benneteket,\
     akik a parinirvánába készültök lépni:\
-    ahány részecske a világban, annyi világkorszakon át maradjatok velünk,\
+    annyi világkorszakon át maradjatok velünk, ahány részecske a világban,\
     a szanszárában vándorló valamennyi lény javára és boldogságára!
 
-12. Bármily csekély érdemet halmoztam is fel\
+12. Bármily csekély érdemet is halmoztam fel\
     leborulással, felajánlással, vétkeim megvallásával,\
     örvendezéssel s azzal, hogy a buddhákat tanításra és maradásra kértem,\
     mindezt most valamennyi lény teljes megvilágosodásáért ajánlom.

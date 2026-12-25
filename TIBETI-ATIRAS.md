@@ -115,6 +115,7 @@ Ezek a szabályok csak szó belsejében érvényesek.
 | Négyszáz versszak a középútról | bzhi brgya pa | sigyapa |
 | Az összpontosítás királya | ting nge ’dzin gyi rgyal po’i mdo | tingngendzin gyi gyelpö do |
 | Az imák királya | ’phags pa bzang po spyod pa’i smon lam gyi rgyal po | pakpa szangpo csöpé mönlam gyi gyelpo |
+| Rövid mandalafelajánlás | man dal bsdus pa | men del düpa |
 
 | Név a magyar szövegben | Wylie |
 |---|---|
@@ -124,6 +125,7 @@ Ezek a szabályok csak szó belsejében érvényesek.
 | Dzsécün Rendava Sönnu Lodrö | rje btsun red mda’ ba gzhon nu blo gros |
 | Dordzsé Dramdül | rdo rje dgra ’dul |
 | Szacsen Kün-ga Nyingpo | sa chen kun dga’ snying po |
+| Gampopa | sgam po pa |
 
 ## Források
 
