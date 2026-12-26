@@ -11,65 +11,64 @@ tibetan_script: འཕགས་པ་བཟང་པོ་སྤྱོད་པ�
 Leborulok az ifjú, nemes Mandzsusrí előtt.
 
 1. (Buddhák), emberek közt oroszlánok,\
-   jelenben, múltban és jövőben\
-   a tíz irány világaiban szabadságba lépők –\
-   testemmel, beszédemmel és őszinte elmémmel\
-   borulok le mindnyájatok előtt.
+   kik a tíz irány világaiban, a három időben szabadságra jutottatok –\
+   testemmel, beszédemmel és tiszta elmémmel\
+   kivétel nélkül mindnyájatok előtt leborulok.
 
 2. Valóságosként megjelenített buddhák,\
-   a bódhiszattva-útba vetett törekvésem erejével,\
+   a bódhiszattva-út iránti törekvésem erejével,\
    annyi testtel, ahány részecske alkotja a világot,\
    mély tisztelettel borulok le mindnyájatok előtt.
 
-3. Ahány részecske, annyi buddha időzik mindegyiken,\
-   valamennyiük körül bódhiszattvák sokasága,\
-   s meggyőződésem, hogy a buddhák ily módon\
-   betöltik a jelenségek egész terét.
+3. Minden részecskén annyi buddha, ahány részecske,\
+   mindegyikük körül bódhiszattvák sokasága;\
+   s meggyőződésem, hogy ily módon\
+   a buddhák betöltik a jelenségek egész terét.
 
 4. Dicséretetek kimeríthetetlen óceánjával,\
    hangom árnyalatainak zengő óceánjával\
-   éneklem meg a buddhák lenyűgöző kiválóságát,\
+   éneklem a buddhák páratlan kiválóságát,\
    s dicsőítelek mindnyájatokat, Szugaták.
 
 5. Gyönyörű virágokat és fejedelmi füzéreket,\
-   édes muzsikát, illatos olajokat és díszernyőket,\
+   édes dallamokat, illatos olajokat és díszernyőket,\
    ragyogó mécseseket és fenséges tömjént\
    ajánlok fel nektek, Győzedelmesek.
 
 6. Szép öltözékeket és finom illatszereket,\
    a Méru-hegy magasságáig halmozott szantálport,\
-   s minden csodás adomány káprázatos sorát\
+   s minden csodás ajándék pompás sorát\
    ajánlom fel nektek, Győzedelmesek.
 
-7. Felülmúlhatatlan, mérhetetlen adományokkal,\
+7. Felülmúlhatatlan, mérhetetlen felajánlásokkal,\
    valamennyi buddha iránti mélységes csodálattal,\
-   a bódhiszattva-útba vetett hit erejével\
-   felajánlást teszek a Győzedelmeseknek, s leborulok mindnyájuk előtt.
+   a bódhiszattva-út iránti meggyőződésem erejével\
+   hódolok és leborulok minden Győzedelmes előtt.
 
-8. Minden vétket, amelyet\
-   a ragaszkodás, a harag és a tudatlanság hatalmában\
-   testemmel, beszédemmel és elmémmel elkövettem,\
-   nyíltan megvallok előttetek.
+8. Minden vétséget, amelyet elkövettem\
+   testemmel, beszédemmel és elmémmel,\
+   a ragaszkodás, a harag és a tudatlanság hatalmában,\
+   egyenként, nyíltan feltárok előttetek.
 
-9. Emelkedett szívvel örvendek\
+9. Tiszta szívvel örvendek\
    a tíz irány buddhái és bódhiszattvái,\
    a magányos felismerők, a tanuló és a tanuláson túljutott srávakák\
    s minden vándorló lény valamennyi érdemének.
 
-10. Tíz irány világainak ragyogó lámpásai,\
-    akik a megvilágosodás fokain át elértétek a buddhák mindentudását,\
+10. A tíz irány világainak ragyogó lámpásai,\
+    kik a megvilágosodás fokain át elértétek a buddhák mindentudását,\
     oltalmazóim, mindnyájatokat kérlek:\
     forgassátok meg a felülmúlhatatlan dharmakereket!
 
 11. Összetett kézzel, szívem mélyéből kérlek benneteket,\
-    akik a parinirvánába készültök lépni:\
-    annyi világkorszakon át maradjatok velünk, ahány részecske a világban,\
+    kik a parinirvána megvalósítására készültök:\
+    annyi világkorszakon át maradjatok, ahány részecske alkotja a világot,\
     a szanszárában vándorló valamennyi lény javára és boldogságára!
 
 12. Bármily csekély érdemet is halmoztam fel\
-    leborulással, felajánlással, vétkeim megvallásával,\
-    örvendezéssel s azzal, hogy a buddhákat tanításra és maradásra kértem,\
-    mindezt most valamennyi lény teljes megvilágosodásáért ajánlom.
+    leborulással, felajánlással, vétkeim megvallásával, örvendezéssel\
+    s azzal, hogy a buddhákat maradásra és tanításra kértem,\
+    mindezt most valamennyi lény teljes megvilágosodására ajánlom.
 
 ---
 
